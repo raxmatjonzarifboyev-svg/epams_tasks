@@ -1,2 +1,2 @@
 # epams_tasks
-epam kampaniyasing python kursidagi tasklar yechimi
+epam kampaniyasing python kursidagi tasklar yechimi 
